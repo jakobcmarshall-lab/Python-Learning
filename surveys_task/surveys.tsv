@@ -1,0 +1,288 @@
+survey_id	site	habitat	species	count	temp_c	observer
+SV-001	Brackwell Wood	woodland	Treecreeper	1	14.2	J. Okafor
+SV-001	Brackwell Wood	woodland	Robin	10	14.2	J. Okafor
+SV-001	Brackwell Wood	hedgerow	Wren	6	14.2	J. Okafor
+SV-001	Brackwell Wood	grassland	Linnet	1	14.2	J. Okafor
+SV-001	Brackwell Wood	grassland	Skylark	1	14.2	J. Okafor
+SV-001	Brackwell Wood	grassland	Chaffinch	5	14.2	J. Okafor
+SV-002	Fenn Marsh	hedgerow	Yellowhammer	1	3.5	M. Lindqvist
+SV-002	Fenn Marsh	wetland	Wren	16	3.5	M. Lindqvist
+SV-003	Oakley Common	grassland	Linnet	4	9.8	S. Patel
+SV-003	Oakley Common	grassland	Skylark	11	9.8	S. Patel
+SV-003	Oakley Common	woodland	Chaffinch	10	9.8	S. Patel
+SV-003	Oakley Common	woodland	Blackbird	16	9.8	S. Patel
+SV-003	Oakley Common	hedgerow	Linnet	6	9.8	S. Patel
+SV-003	Oakley Common	hedgerow	Dunnock	12	9.8	S. Patel
+SV-004	Fenn Marsh	wetland	Kingfisher	9	14.6	S. Patel
+SV-004	Fenn Marsh	wetland	Reed Bunting	6	14.6	S. Patel
+SV-005	Oakley Common	woodland	Robin	14	6.4	J. Okafor
+SV-005	Oakley Common	hedgerow	Robin	21	6.4	J. Okafor
+SV-005	Oakley Common	hedgerow	Blackbird	15	6.4	J. Okafor
+SV-005	Oakley Common	grassland	Skylark	15	6.4	J. Okafor
+SV-005	Oakley Common	grassland	Yellowhammer	1	6.4	J. Okafor
+SV-006	Culver Meadows	woodland	Blackbird	14	14.3	J. Okafor
+SV-006	Culver Meadows	woodland	Wren	3	14.3	J. Okafor
+SV-006	Culver Meadows	wetland	Moorhen	2	14.3	J. Okafor
+SV-006	Culver Meadows	wetland	Reed Bunting	4	14.3	J. Okafor
+SV-006	Culver Meadows	wetland	Wren	10	14.3	J. Okafor
+SV-006	Culver Meadows	wetland	Kingfisher	2	14.3	J. Okafor
+SV-007	Harlow Down	wetland	Wren	15	17.8	S. Patel
+SV-007	Harlow Down	woodland	Great Tit	14	17.8	S. Patel
+SV-007	Harlow Down	woodland	Robin	9	17.8	S. Patel
+SV-007	Harlow Down	woodland	Dunnock	8	17.8	S. Patel
+SV-007	Harlow Down	grassland	Skylark	10	17.8	S. Patel
+SV-007	Harlow Down	grassland	Chaffinch	7	17.8	S. Patel
+SV-007	Harlow Down	grassland	Yellowhammer	11	17.8	S. Patel
+SV-008	Fenn Marsh	hedgerow	Robin	12	20.6	S. Patel
+SV-008	Fenn Marsh	wetland	Wren	12	20.6	S. Patel
+SV-009	Oakley Common	grassland	Chaffinch	1	4.2	S. Patel
+SV-009	Oakley Common	hedgerow	Yellowhammer	4	4.2	S. Patel
+SV-009	Oakley Common	hedgerow	Dunnock	4	4.2	S. Patel
+SV-010	Oakley Common	grassland	Meadow Pipit	11	20.0	S. Patel
+SV-011	Culver Meadows	woodland	Wren	17	13.5	S. Patel
+SV-011	Culver Meadows	wetland	Wren	9	13.5	S. Patel
+SV-011	Culver Meadows	wetland	Moorhen	1	13.5	S. Patel
+SV-012	Oakley Common	grassland	Skylark	7	8.6	A. Reid
+SV-013	Oakley Common	grassland	Skylark	8	17.0	S. Patel
+SV-013	Oakley Common	grassland	Chaffinch	5	17.0	S. Patel
+SV-013	Oakley Common	grassland	Yellowhammer	4	17.0	S. Patel
+SV-013	Oakley Common	woodland	Robin	10	17.0	S. Patel
+SV-013	Oakley Common	woodland	Wren	10	17.0	S. Patel
+SV-013	Oakley Common	hedgerow	Dunnock	12	17.0	S. Patel
+SV-013	Oakley Common	hedgerow	Robin	11	17.0	S. Patel
+SV-014	Fenn Marsh	hedgerow	Yellowhammer	4	11.9	J. Okafor
+SV-014	Fenn Marsh	hedgerow	Blackbird	5	11.9	J. Okafor
+SV-015	Culver Meadows	wetland	Moorhen	6	15.1	S. Patel
+SV-015	Culver Meadows	woodland	Treecreeper	7	15.1	S. Patel
+SV-015	Culver Meadows	woodland	Wren	11	15.1	S. Patel
+SV-015	Culver Meadows	woodland	Robin	14	15.1	S. Patel
+SV-016	Fenn Marsh	wetland	Moorhen	4	11.2	S. Patel
+SV-017	Oakley Common	woodland	Blackbird	11	5.0	S. Patel
+SV-017	Oakley Common	grassland	Meadow Pipit	6	5.0	S. Patel
+SV-017	Oakley Common	grassland	Chaffinch	9	5.0	S. Patel
+SV-017	Oakley Common	grassland	Yellowhammer	13	5.0	S. Patel
+SV-017	Oakley Common	hedgerow	Robin	16	5.0	S. Patel
+SV-017	Oakley Common	hedgerow	Blackbird	5	5.0	S. Patel
+SV-018	Culver Meadows	woodland	Great Tit	8	11.1	J. Okafor
+SV-018	Culver Meadows	woodland	Nuthatch	1	11.1	J. Okafor
+SV-018	Culver Meadows	woodland	Robin	9	11.1	J. Okafor
+SV-018	Culver Meadows	woodland	Blackbird	24	11.1	J. Okafor
+SV-019	Oakley Common	hedgerow	Robin	14	7.4	J. Okafor
+SV-019	Oakley Common	hedgerow	Wren	8	7.4	J. Okafor
+SV-019	Oakley Common	hedgerow	Blackbird	12	7.4	J. Okafor
+SV-019	Oakley Common	grassland	Meadow Pipit	9	7.4	J. Okafor
+SV-019	Oakley Common	grassland	Chaffinch	8	7.4	J. Okafor
+SV-019	Oakley Common	grassland	Kestrel	1	7.4	J. Okafor
+SV-020	Fenn Marsh	wetland	Kingfisher	5	15.4	M. Lindqvist
+SV-020	Fenn Marsh	wetland	Reed Bunting	3	15.4	M. Lindqvist
+SV-021	Culver Meadows	woodland	Great Tit	9	13.4	S. Patel
+SV-021	Culver Meadows	woodland	Wren	15	13.4	S. Patel
+SV-021	Culver Meadows	woodland	Nuthatch	1	13.4	S. Patel
+SV-021	Culver Meadows	wetland	Kingfisher	1	13.4	S. Patel
+SV-021	Culver Meadows	wetland	Moorhen	2	13.4	S. Patel
+SV-021	Culver Meadows	wetland	Wren	7	13.4	S. Patel
+SV-021	Culver Meadows	wetland	Reed Bunting	5	13.4	S. Patel
+SV-022	Culver Meadows	wetland	Reed Bunting	11	12.1	A. Reid
+SV-022	Culver Meadows	woodland	Great Tit	13	12.1	A. Reid
+SV-022	Culver Meadows	woodland	Blackbird	14	12.1	A. Reid
+SV-022	Culver Meadows	woodland	Dunnock	1	12.1	A. Reid
+SV-023	Culver Meadows	woodland	Dunnock	10	7.4	M. Lindqvist
+SV-023	Culver Meadows	woodland	Great Tit	14	7.4	M. Lindqvist
+SV-023	Culver Meadows	wetland	Moorhen	7	7.4	M. Lindqvist
+SV-024	Fenn Marsh	hedgerow	Linnet	3	3.6	A. Reid
+SV-025	Brackwell Wood	woodland	Wren	12	4.9	S. Patel
+SV-025	Brackwell Wood	woodland	Treecreeper	7	4.9	S. Patel
+SV-025	Brackwell Wood	grassland	Meadow Pipit	7	4.9	S. Patel
+SV-025	Brackwell Wood	grassland	Yellowhammer	3	4.9	S. Patel
+SV-025	Brackwell Wood	wetland	Moorhen	4	4.9	S. Patel
+SV-025	Brackwell Wood	wetland	Reed Bunting	8	4.9	S. Patel
+SV-026	Harlow Down	woodland	Dunnock	5	8.7	J. Okafor
+SV-026	Harlow Down	woodland	Blackbird	14	8.7	J. Okafor
+SV-026	Harlow Down	grassland	Skylark	16	8.7	J. Okafor
+SV-026	Harlow Down	grassland	Yellowhammer	1	8.7	J. Okafor
+SV-027	Fenn Marsh	hedgerow	Wren	7	14.3	S. Patel
+SV-027	Fenn Marsh	hedgerow	Robin	16	14.3	S. Patel
+SV-028	Brackwell Wood	wetland	Wren	6	12.1	M. Lindqvist
+SV-028	Brackwell Wood	woodland	Blackbird	15	12.1	M. Lindqvist
+SV-028	Brackwell Wood	woodland	Nuthatch	5	12.1	M. Lindqvist
+SV-028	Brackwell Wood	woodland	Dunnock	9	12.1	M. Lindqvist
+SV-028	Brackwell Wood	hedgerow	Blackbird	13	12.1	M. Lindqvist
+SV-028	Brackwell Wood	hedgerow	Robin	11	12.1	M. Lindqvist
+SV-029	Harlow Down	woodland	Robin	16	14.4	A. Reid
+SV-030	Harlow Down	woodland	Dunnock	9	19.6	S. Patel
+SV-030	Harlow Down	woodland	Nuthatch	1	19.6	S. Patel
+SV-030	Harlow Down	woodland	Wren	5	19.6	S. Patel
+SV-030	Harlow Down	grassland	Kestrel	4	19.6	S. Patel
+SV-030	Harlow Down	grassland	Skylark	15	19.6	S. Patel
+SV-030	Harlow Down	grassland	Linnet	1	19.6	S. Patel
+SV-030	Harlow Down	hedgerow	Blackbird	12	19.6	S. Patel
+SV-030	Harlow Down	hedgerow	Robin	18	19.6	S. Patel
+SV-031	Fenn Marsh	wetland	Wren	6	4.3	J. Okafor
+SV-031	Fenn Marsh	hedgerow	Blackbird	18	4.3	J. Okafor
+SV-032	Harlow Down	woodland	Robin	20	6.9	M. Lindqvist
+SV-032	Harlow Down	hedgerow	Yellowhammer	6	6.9	M. Lindqvist
+SV-033	Brackwell Wood	wetland	Reed Bunting	1	5.1	A. Reid
+SV-033	Brackwell Wood	wetland	Wren	9	5.1	A. Reid
+SV-034	Harlow Down	wetland	Reed Bunting	6	8.0	M. Lindqvist
+SV-034	Harlow Down	hedgerow	Robin	12	8.0	M. Lindqvist
+SV-035	Fenn Marsh	wetland	Reed Bunting	3	11.5	S. Patel
+SV-036	Culver Meadows	wetland	Reed Bunting	6	9.6	M. Lindqvist
+SV-036	Culver Meadows	wetland	Moorhen	11	9.6	M. Lindqvist
+SV-036	Culver Meadows	woodland	Robin	15	9.6	M. Lindqvist
+SV-036	Culver Meadows	woodland	Wren	12	9.6	M. Lindqvist
+SV-037	Culver Meadows	wetland	Reed Bunting	7	13.5	A. Reid
+SV-037	Culver Meadows	woodland	Blackbird	20	13.5	A. Reid
+SV-037	Culver Meadows	woodland	Dunnock	12	13.5	A. Reid
+SV-038	Fenn Marsh	hedgerow	Robin	14	13.9	J. Okafor
+SV-038	Fenn Marsh	hedgerow	Wren	10	13.9	J. Okafor
+SV-038	Fenn Marsh	hedgerow	Blackbird	8	13.9	J. Okafor
+SV-039	Harlow Down	woodland	Great Tit	13	9.6	S. Patel
+SV-039	Harlow Down	wetland	Moorhen	2	9.6	S. Patel
+SV-039	Harlow Down	wetland	Wren	6	9.6	S. Patel
+SV-039	Harlow Down	wetland	Reed Bunting	1	9.6	S. Patel
+SV-039	Harlow Down	grassland	Linnet	2	9.6	S. Patel
+SV-039	Harlow Down	grassland	Chaffinch	8	9.6	S. Patel
+SV-039	Harlow Down	grassland	Yellowhammer	17	9.6	S. Patel
+SV-040	Oakley Common	grassland	Chaffinch	6	3.2	A. Reid
+SV-040	Oakley Common	hedgerow	Dunnock	7	3.2	A. Reid
+SV-041	Fenn Marsh	wetland	Wren	5	14.4	J. Okafor
+SV-041	Fenn Marsh	wetland	Moorhen	10	14.4	J. Okafor
+SV-041	Fenn Marsh	hedgerow	Robin	17	14.4	J. Okafor
+SV-042	Fenn Marsh	wetland	Wren	2	10.6	S. Patel
+SV-042	Fenn Marsh	wetland	Moorhen	2	10.6	S. Patel
+SV-042	Fenn Marsh	hedgerow	Robin	12	10.6	S. Patel
+SV-043	Oakley Common	woodland	Great Tit	4	18.8	S. Patel
+SV-044	Culver Meadows	woodland	Robin	11	17.8	M. Lindqvist
+SV-044	Culver Meadows	woodland	Wren	12	17.8	M. Lindqvist
+SV-044	Culver Meadows	woodland	Chaffinch	9	17.8	M. Lindqvist
+SV-045	Harlow Down	hedgerow	Robin	19	18.9	M. Lindqvist
+SV-045	Harlow Down	hedgerow	Wren	13	18.9	M. Lindqvist
+SV-045	Harlow Down	hedgerow	Dunnock	16	18.9	M. Lindqvist
+SV-046	Culver Meadows	wetland	Wren	6	11.2	M. Lindqvist
+SV-046	Culver Meadows	wetland	Moorhen	10	11.2	M. Lindqvist
+SV-047	Brackwell Wood	grassland	Chaffinch	8	17.3	S. Patel
+SV-047	Brackwell Wood	grassland	Linnet	7	17.3	S. Patel
+SV-047	Brackwell Wood	wetland	Wren	7	17.3	S. Patel
+SV-047	Brackwell Wood	woodland	Great Tit	1	17.3	S. Patel
+SV-048	Culver Meadows	woodland	Robin	10	13.5	A. Reid
+SV-048	Culver Meadows	wetland	Moorhen	9	13.5	A. Reid
+SV-049	Fenn Marsh	wetland	Reed Bunting	9	16.4	A. Reid
+SV-049	Fenn Marsh	wetland	Moorhen	2	16.4	A. Reid
+SV-049	Fenn Marsh	hedgerow	Robin	18	16.4	A. Reid
+SV-049	Fenn Marsh	hedgerow	Dunnock	5	16.4	A. Reid
+SV-049	Fenn Marsh	hedgerow	Wren	5	16.4	A. Reid
+SV-050	Oakley Common	grassland	Yellowhammer	11	10.4	A. Reid
+SV-050	Oakley Common	hedgerow	Linnet	3	10.4	A. Reid
+SV-050	Oakley Common	hedgerow	Yellowhammer	2	10.4	A. Reid
+SV-050	Oakley Common	hedgerow	Blackbird	16	10.4	A. Reid
+SV-050	Oakley Common	woodland	Dunnock	6	10.4	A. Reid
+SV-050	Oakley Common	woodland	Blackbird	16	10.4	A. Reid
+SV-051	Culver Meadows	wetland	Moorhen	4	7.9	M. Lindqvist
+SV-052	Culver Meadows	wetland	Wren	11	13.5	A. Reid
+SV-053	Harlow Down	wetland	Wren	9	13.6	J. Okafor
+SV-053	Harlow Down	wetland	Moorhen	7	13.6	J. Okafor
+SV-053	Harlow Down	wetland	Reed Bunting	8	13.6	J. Okafor
+SV-053	Harlow Down	hedgerow	Robin	10	13.6	J. Okafor
+SV-053	Harlow Down	hedgerow	Dunnock	4	13.6	J. Okafor
+SV-053	Harlow Down	grassland	Meadow Pipit	1	13.6	J. Okafor
+SV-054	Fenn Marsh	wetland	Moorhen	13	3.9	S. Patel
+SV-055	Harlow Down	wetland	Wren	12	17.3	S. Patel
+SV-055	Harlow Down	wetland	Moorhen	1	17.3	S. Patel
+SV-055	Harlow Down	hedgerow	Wren	9	17.3	S. Patel
+SV-055	Harlow Down	hedgerow	Blackbird	12	17.3	S. Patel
+SV-055	Harlow Down	grassland	Kestrel	1	17.3	S. Patel
+SV-055	Harlow Down	grassland	Chaffinch	7	17.3	S. Patel
+SV-056	Oakley Common	woodland	Blackbird	20	15.5	S. Patel
+SV-057	Oakley Common	grassland	Skylark	5	6.8	S. Patel
+SV-057	Oakley Common	grassland	Yellowhammer	9	6.8	S. Patel
+SV-057	Oakley Common	grassland	Linnet	6	6.8	S. Patel
+SV-057	Oakley Common	woodland	Blackbird	15	6.8	S. Patel
+SV-057	Oakley Common	woodland	Robin	4	6.8	S. Patel
+SV-057	Oakley Common	hedgerow	Wren	12	6.8	S. Patel
+SV-058	Oakley Common	hedgerow	Robin	26	15.8	S. Patel
+SV-058	Oakley Common	grassland	Yellowhammer	7	15.8	S. Patel
+SV-058	Oakley Common	grassland	Chaffinch	1	15.8	S. Patel
+SV-059	Harlow Down	grassland	Skylark	2	16.6	M. Lindqvist
+SV-059	Harlow Down	grassland	Chaffinch	6	16.6	M. Lindqvist
+SV-059	Harlow Down	woodland	Chaffinch	10	16.6	M. Lindqvist
+SV-059	Harlow Down	woodland	Robin	15	16.6	M. Lindqvist
+SV-059	Harlow Down	woodland	Blackbird	12	16.6	M. Lindqvist
+SV-059	Harlow Down	wetland	Wren	3	16.6	M. Lindqvist
+SV-059	Harlow Down	wetland	Reed Bunting	10	16.6	M. Lindqvist
+SV-060	Oakley Common	hedgerow	Robin	22	7.1	A. Reid
+SV-060	Oakley Common	hedgerow	Wren	13	7.1	A. Reid
+SV-061	Fenn Marsh	hedgerow	Dunnock	9	11.7	S. Patel
+SV-061	Fenn Marsh	hedgerow	Wren	3	11.7	S. Patel
+SV-061	Fenn Marsh	hedgerow	Blackbird	12	11.7	S. Patel
+SV-061	Fenn Marsh	wetland	Wren	12	11.7	S. Patel
+SV-061	Fenn Marsh	wetland	Reed Bunting	8	11.7	S. Patel
+SV-062	Fenn Marsh	hedgerow	Wren	2	16.8	M. Lindqvist
+SV-062	Fenn Marsh	hedgerow	Blackbird	27	16.8	M. Lindqvist
+SV-062	Fenn Marsh	wetland	Reed Bunting	1	16.8	M. Lindqvist
+SV-062	Fenn Marsh	wetland	Wren	5	16.8	M. Lindqvist
+SV-063	Fenn Marsh	wetland	Kingfisher	1	11.6	J. Okafor
+SV-063	Fenn Marsh	hedgerow	Robin	17	11.6	J. Okafor
+SV-063	Fenn Marsh	hedgerow	Linnet	1	11.6	J. Okafor
+SV-063	Fenn Marsh	hedgerow	Blackbird	9	11.6	J. Okafor
+SV-064	Oakley Common	grassland	Skylark	7	6.0	M. Lindqvist
+SV-064	Oakley Common	hedgerow	Blackbird	7	6.0	M. Lindqvist
+SV-064	Oakley Common	hedgerow	Wren	6	6.0	M. Lindqvist
+SV-064	Oakley Common	woodland	Great Tit	5	6.0	M. Lindqvist
+SV-065	Fenn Marsh	wetland	Wren	13	16.6	M. Lindqvist
+SV-065	Fenn Marsh	wetland	Reed Bunting	8	16.6	M. Lindqvist
+SV-065	Fenn Marsh	hedgerow	Blackbird	17	16.6	M. Lindqvist
+SV-065	Fenn Marsh	hedgerow	Wren	9	16.6	M. Lindqvist
+SV-065	Fenn Marsh	hedgerow	Robin	19	16.6	M. Lindqvist
+SV-066	Oakley Common	woodland	Robin	21	10.3	J. Okafor
+SV-066	Oakley Common	woodland	Great Tit	5	10.3	J. Okafor
+SV-066	Oakley Common	hedgerow	Yellowhammer	8	10.3	J. Okafor
+SV-066	Oakley Common	hedgerow	Robin	11	10.3	J. Okafor
+SV-066	Oakley Common	hedgerow	Wren	13	10.3	J. Okafor
+SV-067	Culver Meadows	woodland	Chaffinch	5	19.3	S. Patel
+SV-067	Culver Meadows	woodland	Wren	9	19.3	S. Patel
+SV-067	Culver Meadows	woodland	Blackbird	10	19.3	S. Patel
+SV-067	Culver Meadows	wetland	Moorhen	5	19.3	S. Patel
+SV-068	Oakley Common	hedgerow	Dunnock	16	15.5	S. Patel
+SV-068	Oakley Common	grassland	Yellowhammer	1	15.5	S. Patel
+SV-068	Oakley Common	grassland	Skylark	13	15.5	S. Patel
+SV-068	Oakley Common	grassland	Linnet	1	15.5	S. Patel
+SV-068	Oakley Common	woodland	Great Tit	7	15.5	S. Patel
+SV-069	Fenn Marsh	wetland	Wren	8	18.9	A. Reid
+SV-069	Fenn Marsh	wetland	Moorhen	8	18.9	A. Reid
+SV-069	Fenn Marsh	hedgerow	Blackbird	13	18.9	A. Reid
+SV-069	Fenn Marsh	hedgerow	Robin	11	18.9	A. Reid
+SV-070	Harlow Down	woodland	Nuthatch	2	5.6	S. Patel
+SV-070	Harlow Down	woodland	Robin	13	5.6	S. Patel
+SV-070	Harlow Down	grassland	Chaffinch	3	5.6	S. Patel
+SV-070	Harlow Down	grassland	Meadow Pipit	1	5.6	S. Patel
+SV-070	Harlow Down	grassland	Skylark	19	5.6	S. Patel
+SV-071	Oakley Common	grassland	Skylark	6	16.1	M. Lindqvist
+SV-071	Oakley Common	grassland	Yellowhammer	7	16.1	M. Lindqvist
+SV-071	Oakley Common	woodland	Robin	10	16.1	M. Lindqvist
+SV-072	Fenn Marsh	wetland	Wren	5	6.3	M. Lindqvist
+SV-072	Fenn Marsh	wetland	Reed Bunting	1	6.3	M. Lindqvist
+SV-073	Harlow Down	woodland	Great Tit	19	15.0	J. Okafor
+SV-073	Harlow Down	hedgerow	Wren	13	15.0	J. Okafor
+SV-074	Oakley Common	woodland	Chaffinch	10	13.8	A. Reid
+SV-074	Oakley Common	woodland	Robin	16	13.8	A. Reid
+SV-074	Oakley Common	grassland	Chaffinch	17	13.8	A. Reid
+SV-075	Oakley Common	grassland	Chaffinch	1	19.5	S. Patel
+SV-075	Oakley Common	hedgerow	Robin	13	19.5	S. Patel
+SV-075	Oakley Common	hedgerow	Yellowhammer	6	19.5	S. Patel
+SV-075	Oakley Common	woodland	Wren	9	19.5	S. Patel
+SV-075	Oakley Common	woodland	Great Tit	9	19.5	S. Patel
+SV-076	Culver Meadows	woodland	Great Tit	14	17.2	M. Lindqvist
+SV-076	Culver Meadows	woodland	Robin	10	17.2	M. Lindqvist
+SV-076	Culver Meadows	woodland	Blackbird	15	17.2	M. Lindqvist
+SV-076	Culver Meadows	wetland	Wren	9	17.2	M. Lindqvist
+SV-076	Culver Meadows	wetland	Reed Bunting	1	17.2	M. Lindqvist
+SV-077	Brackwell Wood	woodland	Dunnock	3	16.0	S. Patel
+SV-078	Brackwell Wood	grassland	Chaffinch	5	14.2	J. Okafor
+SV-078	Brackwell Wood	grassland	Meadow Pipit	11	14.2	J. Okafor
+SV-078	Brackwell Wood	grassland	Skylark	8	14.2	J. Okafor
+SV-078	Brackwell Wood	grassland	Kestrel	1	14.2	J. Okafor
+SV-079	Fenn Marsh	wetland	Wren	6	7.6	S. Patel
+SV-079	Fenn Marsh	wetland	Kingfisher	3	7.6	S. Patel
+SV-080	Culver Meadows	woodland	Great Tit	9	5.6	J. Okafor
+SV-080	Culver Meadows	wetland	Wren	9	5.6	J. Okafor
+SV-080	Culver Meadows	wetland	Kingfisher	2	5.6	J. Okafor
