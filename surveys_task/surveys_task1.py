@@ -1,5 +1,5 @@
 import os
-filepath = r'C:\Users\Admin\OneDrive\Documents\Python-Learning\surveys_task\surveys.tsv'
+filepath = 'surveys_task/surveys.tsv'
 
 def load_records(filepath):
     with open(filepath) as f:

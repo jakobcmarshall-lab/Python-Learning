@@ -1,6 +1,6 @@
 import os
 
-filepath = r'C:\Users\Admin\OneDrive\Documents\Python-Learning\expression_task\expression.tsv'
+filepath = 'expression_task/expression.tsv'
 
 def load_records(filepath):
     with open(filepath) as f:

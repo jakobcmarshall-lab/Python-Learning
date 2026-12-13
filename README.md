@@ -10,6 +10,6 @@ Working through *Automate the Boring Stuff with Python* 3rd edition and Rosalind
 
 ## Progress
 
-Chapters 1-8 and 10 complete. Chapter 9 deferred.
+Chapters 1-8 and 10 complete. Chapter 9 deferred. Rosalind problems 1-6 complete.
 
 

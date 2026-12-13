@@ -1,5 +1,5 @@
 import os
-filepath = r'C:\Users\Admin\OneDrive\Documents\Python-Learning\ch10_notes\sample.fasta'
+filepath = 'ch10_notes/sample.fasta'
 
 def load_fasta(filepath):
     if os.path.exists(filepath) == False:
