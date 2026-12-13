@@ -1,6 +1,6 @@
 import pyperclip
-
-with open(r'C:\Users\Admin\Downloads\rosalind_revc.txt') as f:
+filepath = 'Rosalind/rosalind_03_comp.txt'
+with open(filepath) as f:
     dna_seq = f.read()
 
 dna_seq = dna_seq.strip()

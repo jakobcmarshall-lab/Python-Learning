@@ -1,6 +1,6 @@
 import pyperclip
-
-with open(r'C:\Users\Admin\Downloads\rosalind_fib.txt') as f:
+filepath = 'Rosalind/rosalind_04_rabbits.txt'
+with open(filepath) as f:
     values = f.read().split()
     months = int(values[0])
     litter = int(values[1])

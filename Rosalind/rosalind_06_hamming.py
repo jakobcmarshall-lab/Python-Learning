@@ -1,6 +1,6 @@
 import pyperclip
 
-filepath = r'C:\Users\Admin\Downloads\rosalind_hamm.txt'
+filepath = 'Rosalind/rosalind_06_hamming.txt'
 with open(filepath) as f:
     dna_strings = f.read()
     

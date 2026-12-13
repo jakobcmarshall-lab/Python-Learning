@@ -1,4 +1,6 @@
-with open(r'C:\Users\Admin\Downloads\rosalind_dna.txt') as f:
+import pyperclip
+filepath = 'Rosalind/rosalind_01_dna.txt'
+with open(filepath) as f:
     seq = f.read()
 
 def count_DNA_string(seq):
@@ -10,3 +12,4 @@ def count_DNA_string(seq):
     return counts
 
 print(count_DNA_string(seq))
+pyperclip.copy(count_DNA_string(seq))
