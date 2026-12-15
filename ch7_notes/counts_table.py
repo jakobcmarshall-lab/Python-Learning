@@ -1,7 +1,7 @@
 counts = {'A': 12, 'T': 3, 'G': 7, 'C':1}
 table = {'ATG': 'Met', 'GCC':'Ala', 'TTA': 'Leu'}
 
-def filter_counts(counts, minimum):
+def filter_counts(count, minimum):
     above_min_counts = {}
     for base, num in count.items():
         if num >= minimum:
